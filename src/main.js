@@ -11,7 +11,7 @@ projects.filter(p=>!p.featured).forEach(p=>{
 const featured=projects.filter(p=>p.featured);
 featured.forEach((p,i)=>{
  const slide=document.createElement('article');slide.className='slide';
- slide.innerHTML=`<div class="shot"><img src="./projects/${p.id}.webp" alt="Screenshot of ${escapeHTML(p.title)}"${i?' loading="lazy"':''}></div><div class="slide-info"><span class="meta">${escapeHTML(p.category)}</span><h2>${escapeHTML(p.title)}</h2><p>${escapeHTML(p.description)}</p><button class="detail-link" data-project="${p.id}" aria-label="View ${escapeHTML(p.title)} details">View project <span aria-hidden="true">→</span></button></div>`;
+ slide.innerHTML=`<div class="shot"><img src="./projects/${p.id}.webp" alt="Screenshot of ${escapeHTML(p.title)}"${i?' loading="lazy"':''}></div><div class="slide-info"><span class="meta">${escapeHTML(p.category)}</span><h2>${escapeHTML(p.title)}</h2>${p.stat?`<strong class="stat">${escapeHTML(p.stat)}</strong>`:''}<p>${escapeHTML(p.description)}</p><button class="detail-link" data-project="${p.id}" aria-label="View ${escapeHTML(p.title)} details">View project <span aria-hidden="true">→</span></button></div>`;
  slides.append(slide);
  const pick=document.createElement('button');pick.type='button';pick.textContent=p.title;pick.addEventListener('click',()=>show(i));picks.append(pick);
 });
