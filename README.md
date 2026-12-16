@@ -1,6 +1,6 @@
 # Travis — Project portfolio
 
-A responsive static portfolio with ten projects, category filters, and accessible project detail dialogs. Built with vanilla JavaScript, CSS, and Vite. Project descriptions draw on the Markdown documents in this repository and the supplied project summaries. Status labels distinguish prototypes, requirements, and roadmap features. Illustrations are decorative, not screenshots of the original applications.
+A responsive static portfolio with four featured projects, more below, category filters, and accessible project detail dialogs. Built with vanilla JavaScript, CSS, and Vite. Project descriptions draw on the Markdown documents in this repository and the supplied project summaries. Status labels distinguish prototypes, requirements, and roadmap features. Featured carousel screenshots are in `public/projects/`, named by project id.
 
 ## Local development
 
@@ -21,4 +21,4 @@ Deploy the generated `dist` folder to a static host. For Netlify, import this Gi
 
 ## Editing
 
-Project content is in `src/projects.js`; homepage content is in `index.html`; visual styling is in `src/style.css`. “Travis” is the provisional personal name used in the design. The six original project Markdown documents are preserved as supplied.
+Project content is in `src/projects.js`; homepage content is in `index.html`; visual styling is in `src/style.css`. The logo (also the favicon) is `public/logo.svg`; brand colors are the variables at the top of `src/style.css`. The six original project Markdown documents are preserved as supplied.
